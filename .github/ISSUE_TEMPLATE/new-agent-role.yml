@@ -1,0 +1,44 @@
+name: New agent role request
+description: Propose a new role/persona in the workflow.
+title: "role: "
+labels:
+  - enhancement
+  - agent-role
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What recurring problem is not handled by current roles?
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Proposed role scope
+      description: What should this role own, and what should it avoid?
+    validations:
+      required: true
+
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Trigger conditions
+      description: When should work be routed to this role?
+      placeholder: Use this role when...
+
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and overlap
+      description: What overlap exists with current roles, and how should conflicts be resolved?
+
+  - type: checkboxes
+    id: compatibility
+    attributes:
+      label: Compatibility checklist
+      options:
+        - label: This can be introduced as optional first
+        - label: Existing role responsibilities remain clear
+        - label: Handoff points are defined

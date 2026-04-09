@@ -1,0 +1,36 @@
+name: Docs gap
+description: Request clarification or report missing, confusing, or outdated documentation.
+title: "docs: "
+labels:
+  - documentation
+body:
+  - type: textarea
+    id: missing
+    attributes:
+      label: What is missing or unclear?
+      description: Describe the gap as specifically as possible.
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: Related page
+      description: Which doc did you read when you got stuck?
+      placeholder: docs/00-start-here-walkthrough.md
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to find?
+      description: Describe the exact answer or example that would have helped.
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Audience
+      options:
+        - First-time adopter
+        - Maintainer of this template
+        - Team lead / reviewer
+        - Other

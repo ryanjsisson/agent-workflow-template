@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a problem with the template, docs, scripts, or workflow behavior.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened and what did you expect?
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction steps
+      description: List exact steps so we can reproduce the issue.
+      placeholder: |
+        1. Copy snapshot into repo
+        2. Reload VS Code
+        3. Run ...
+        4. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      description: OS, VS Code version, Copilot mode, and any relevant extension/version info.
+    validations:
+      required: true
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact
+      description: Is this blocking adoption, shipping, or only causing confusion?
